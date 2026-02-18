@@ -1,0 +1,6 @@
+Preadmission
+Admission
+Fees
+Exam
+Inventory
+HRMS
